@@ -158,6 +158,7 @@ uv run mkdocs serve
 
 ## Related Works | 相关项目
 
+- [BJUT-CS：北工大计算机专业课程资料（含实验代码、课设工程）](https://github.com/OldGlycine/BJUT-CS)
 - [上海交通大学生存手册](https://survivesjtu.gitbook.io/survivesjtumanual/)
 - [浙江大学课程攻略共享计划](https://github.com/QSCTech/zju-icicles)
 - [北大计算机课程大作业](https://github.com/tongtzeho/PKUCourse)
