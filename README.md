@@ -52,43 +52,14 @@
 ## Contribution | 如何贡献一份资料
 
 > **你不需要会写代码，不需要本地部署，只需要一个 GitHub 账号。**
-> 提交 PR 后，CI 会自动构建和部署，你什么都不用管。
 
-### 三步贡献
+1. Fork 本项目。
+2. 在你的仓库里进入对应的课程文件夹（如 `高等数学（工）/`），点击 **Add file → Upload files** 上传资料。
+3. 回到本项目提交 Pull Request。合并后网站会自动更新。
 
-**第 1 步：Fork 本项目**
+不想学 Fork 和 PR，也可以直接在 [Issues](https://github.com/bjut-swift/BJUT-Helper/issues/new/choose) 里选择「上传资料」，把文件作为附件上传，维护者会帮你添加。
 
-点击页面右上角的 **Fork** 按钮，将项目复制到你自己的 GitHub 账号下。
-
-**第 2 步：上传文件**
-
-在你 Fork 的仓库中，找到对应的课程文件夹（如 `高等数学（工）/`），点击 **Add file → Upload files**，把你的资料拖进去。
-
-- 如果需要**新建课程文件夹**：点击 **Add file → Create new file**，在文件名处输入 `课程名/.gitkeep`，提交后就能在新文件夹里上传文件了。
-- 文件格式推荐：PDF、Markdown、$\LaTeX$、docx（建议用 Markdown 代替 Word）
-- **不收录**老师的课件原件
-
-**第 3 步：提交 PR**
-
-回到[本项目主页](https://github.com/bjut-swift/BJUT-Helper)，点击 **Pull requests → New pull request**，选择你的 Fork 分支，提交即可。
-
-合并后网站会**自动更新**，无需任何手动操作。🎉
-
-> **更简单的方式**：不想学 Fork/PR？直接在 [Issues](https://github.com/bjut-swift/BJUT-Helper/issues) 里上传文件附件，说明是哪门课的资料，维护者会帮你添加。
-
-<details>
-<summary>📺 视频教程</summary>
-
-B 站视频：[3 分钟成为 GitHub 开源项目贡献者](https://www.bilibili.com/video/BV1Fs4y1C7kS/?vd_source=0d0027b2a15be6333ab384009d32163d)
-
-</details>
-
-### 贡献内容说明
-
-- 欢迎：笔记、复习资料、历年试卷、选课攻略、课程评价
-- 课程评价可以写在对应课程文件夹的 `README.md` 中
-- 命名建议：`届-专业-姓名.md`（如 `24-信管-张三.md`）
-- 有任何问题欢迎通过 `bjutswift.cn@gmail.com` 联系我们
+完整步骤、文件命名规范和不收录的内容，请看 [贡献指南 CONTRIBUTING.md](https://github.com/bjut-swift/BJUT-Helper/blob/master/CONTRIBUTING.md)。
 
 ## Download | 下载方式
 
