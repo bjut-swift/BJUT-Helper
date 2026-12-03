@@ -62,7 +62,7 @@
 
 **第 2 步：上传文件**
 
-在你 Fork 的仓库中，找到对应的课程文件夹（如 `高等数学(工)/`），点击 **Add file → Upload files**，把你的资料拖进去。
+在你 Fork 的仓库中，找到对应的课程文件夹（如 `高等数学（工）/`），点击 **Add file → Upload files**，把你的资料拖进去。
 
 - 如果需要**新建课程文件夹**：点击 **Add file → Create new file**，在文件名处输入 `课程名/.gitkeep`，提交后就能在新文件夹里上传文件了。
 - 文件格式推荐：PDF、Markdown、$\LaTeX$、docx（建议用 Markdown 代替 Word）
