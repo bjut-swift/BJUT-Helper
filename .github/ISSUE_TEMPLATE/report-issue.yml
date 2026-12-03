@@ -1,0 +1,31 @@
+name: 报告问题
+description: 文件错误、链接失效、网站显示异常、侵权内容等。
+title: "[问题] "
+labels: []
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 问题类型
+      options:
+        - 文件内容有错误
+        - 文件无法下载或链接失效
+        - 网站显示异常
+        - 重复的资料
+        - 侵权或含个人信息的内容
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: 相关位置
+      description: 课程名、文件名或网页链接。
+      placeholder: 例如 线性代数（工）/2022-2023-1-线性代数（工）-期末试卷.pdf
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 发生了什么，你希望怎样处理。可以附上截图。
+    validations:
+      required: true

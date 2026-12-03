@@ -1,0 +1,62 @@
+name: 上传资料
+description: 不会用 Fork 和 PR？在这里上传附件，维护者会帮你放进对应课程文件夹。
+title: "[上传资料] 课程名 - 资料类型"
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢分享。请填写下面的信息，并把文件拖进「附件」一栏。
+        详细说明见 [贡献指南](https://github.com/bjut-swift/BJUT-Helper/blob/master/CONTRIBUTING.md)。
+  - type: input
+    id: course
+    attributes:
+      label: 课程名
+      description: 尽量与仓库里已有的课程文件夹名一致。新课程请写全称。
+      placeholder: 例如 高等数学（工）
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: 资料类型
+      multiple: true
+      options:
+        - 试卷
+        - 试卷答案
+        - 笔记 / 复习资料
+        - 作业
+        - 实验
+        - 课程评价 / 选课攻略
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: semester
+    attributes:
+      label: 学年学期
+      description: 资料对应的学年和学期，不确定可以留空。
+      placeholder: 例如 2023-2024-1（2023-2024 学年第一学期）
+  - type: textarea
+    id: files
+    attributes:
+      label: 附件
+      description: 把文件拖到这里上传。GitHub 附件单个文件不能超过 25MB，更大的文件请拆分或压缩。
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: 补充说明
+      description: 例如授课老师、A/B 卷、答案是否完整。
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 上传前确认
+      options:
+        - label: 我已在对应课程文件夹里查过，没有重复的资料。
+          required: true
+        - label: 文件里没有学号、本人或他人的姓名等个人信息。
+          required: true
+        - label: 不是老师的课件原件，也不是受版权保护的论文或教材。
+          required: true
