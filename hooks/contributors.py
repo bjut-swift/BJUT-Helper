@@ -11,6 +11,13 @@ REPO = "bjut-swift/BJUT-Helper"
 BRANCH = "master"
 CACHE_FILE = ".cache/contributors.json"
 
+# 课程文件夹改名后，GitHub 按路径查提交时不会跟着改名走。
+# 在这里登记旧名字，页面会把新旧路径的贡献者合在一起显示。
+RENAMED = {
+    "高等数学（工）": ["高等数学(工)"],
+    "概率论与数理统计（工）": ["概率论与数理统计(工)"],
+}
+
 _cache = {}
 _token = ""
 _rate_limited = False
@@ -45,19 +52,22 @@ def on_page_context(context, page, config, nav):
         headers["Authorization"] = f"token {_token}"
 
     url = f"{GITHUB_API}/repos/{REPO}/commits"
-    params = {"path": title, "sha": BRANCH, "per_page": 100}
 
     try:
-        r = requests.get(url, params=params, headers=headers, timeout=10)
-        if r.status_code != 200:
-            if r.status_code in (401, 403):
-                _rate_limited = True
-            LOG.warning("contributors: %d for %s", r.status_code, title)
-            return context
+        commits = []
+        for path in [title] + RENAMED.get(title, []):
+            params = {"path": path, "sha": BRANCH, "per_page": 100}
+            r = requests.get(url, params=params, headers=headers, timeout=10)
+            if r.status_code != 200:
+                if r.status_code in (401, 403):
+                    _rate_limited = True
+                LOG.warning("contributors: %d for %s", r.status_code, path)
+                return context
+            commits.extend(r.json())
 
         authors = []
         seen = set()
-        for commit in r.json():
+        for commit in commits:
             author = commit.get("author")
             if not author or not author.get("login"):
                 continue
